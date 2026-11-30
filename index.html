@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restraunt app</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo"><i class="bx bx-basket"></i>Deliciacy</a>
+        <!--Menu icon-->
+        <div class="bx bx-menu" id="menu-icon"></div>
+        <!--Nav List-->
+        <ul class="navbar">
+            <li><a href="#home" class="home-active">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#products" >Products</a></li>
+            <li><a href="#about" >About</a></li>
+            <li><a href="#customers" >Customers</a></li>
+        </ul>
+        <!--profile-->
+        <div class="profile">
+            <img src="img/profile.jpg" alt="">
+            <span>Michel Jenish</span>
+            <i class="bx bx-caret-down"></i>
+        </div>
+
+    </header>
+    <section class="home swiper home-swiper" id="home" aria-label="Featured dishes">
+         <div class="swiper-wrapper">
+            <!--slide1-->
+            <div class="swiper-slide">
+                 <div class="home-text">
+                    <span>We are deliciacy</span>
+                    <h1 class="slide-text">choose deliciacy <br> the best healthy <br>chicken salad</h1>
+                    <a href="#" class="btn">Shop Now<i class="bx bx-arrow-right" ></i></a>
+                  
+                </div>
+                  <div class="home-image">
+                    <img src="img/home1.png" alt="Fresh chicken salad">
+                  </div>
+            </div>
+            <!--slide 2-->
+            <div class="swiper-slide">
+                 <div class="home-text">
+                    <span>We are deliciacy</span>
+                    <h1 class="slide-text">choose deliciacy <br> the best healthy <br>chicken salad</h1>
+                    <a href="#" class="btn">Shop Now<i class="bx bx-arrow-right" ></i></a>
+                  
+                 </div>
+                  <div class="home-image">
+                    <img src="img/home2.png" alt="Featured dish">
+                  </div>
+            </div>
+            <!--slide 3-->
+            <div class="swiper-slide">
+                 <div class="home-text">
+                    <span>We are deliciacy</span>
+                    <h1 class="slide-text">choose deliciacy <br> the best healthy <br>chicken salad</h1>
+                    <a href="#" class="btn">Shop Now<i class="bx bx-arrow-right" ></i></a>
+                  
+                 </div>
+                  <div class="home-image">
+                    <img src="img/home3.png" alt="Featured dish">
+                  </div>
+            </div>
+         </div>
+         <div class="swiper-pagination"></div>
+         <div class="swiper-button-next"></div>
+         <div class="swiper-button-prev"></div>
+    </section>
+    <section class="categories" id="categoires">
+        <div class="heading">
+         <h1>Browse our Hottest <br><span>Categories</span></h1>
+         <a href="#" class="btn">See All<i class='bx bx-right-arrow'></i></a>
+        </div>
+    </section>
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
